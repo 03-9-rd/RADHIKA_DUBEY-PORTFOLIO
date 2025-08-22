@@ -1,0 +1,64 @@
+/* Font Import */
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+/* Base CSS Variables for Light Theme */
+:root {
+  --bg-primary: #f8f8f8;
+  --bg-secondary: #ffffff;
+  --bg-tertiary: #f0f0f0;
+  --bg-accent: #e0e7ff; /* Light blue/purple for hover */
+  --text-primary: #333333;
+  --text-secondary: #555555;
+  --text-accent: #6b46c1; /* Deep purple */
+  --primary-color: #6b46c1; /* Main brand color */
+  --card-bg: #ffffff;
+  --border-color: #e2e8f0;
+  --tech-badge-bg: #e0e7ff;
+  --tech-badge-text: #553c9a;
+}
+
+/* Dark Theme Variables */
+body.dark {
+  --bg-primary: #0A0A1F; /* Very dark blue/black for cosmic feel */
+  --bg-secondary: #1A1A3A; /* Slightly lighter dark for cards/header */
+  --bg-tertiary: #2A2A5A; /* Even lighter dark for inputs/skill bars */
+  --bg-accent: #7B24E0; /* Deep violet/purple for hover/accents */
+  --text-primary: #E0E0F5; /* Light gray/blue for main text */
+  --text-secondary: #C0C0E5; /* Slightly darker light for secondary text */
+  --text-accent: #C77DFF; /* Brighter violet/purple for highlights */
+  --primary-color: #BB86FC; /* Main brand color */
+  --card-bg: #1A1A3A;
+  --border-color: #3A3A6A;
+  --tech-badge-bg: #4A148C; /* Darker purple for badges */
+  --tech-badge-text: #E0E7FF;
+}
+
+/* Tailwind CSS base styles */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Animations */
+@keyframes fadeInOut {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in-up {
+  animation: fadeInOut 0.8s ease-out forwards;
+  opacity: 0; /* Hidden by default */
+}
+
+.delay-0 { animation-delay: 0s; }
+.delay-100 { animation-delay: 0.1s; }
+.delay-200 { animation-delay: 0.2s; }
+.delay-300 { animation-delay: 0.3s; }
+.delay-400 { animation-delay: 0.4s; }
+/* Add more delays as needed */
+
+/* Shery.js related styles (if any, often handled by Shery itself) */
+/* You might need to add specific styles here if Shery.js adds classes */
+.magnetic-button, .magnetic-image {
+  cursor: pointer; /* Indicate interactivity */
+}
