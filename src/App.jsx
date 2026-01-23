@@ -401,12 +401,12 @@ const AboutSection = () => {
                         description="Designing intuitive user interfaces and seamless user experiences."
                         delay={0.3}
                     />
-                    <AboutFeatureCard
+                    {/* <AboutFeatureCard
                         icon={<Briefcase className="w-8 h-8 text-[var(--text-accent)]" />}
                         title="Project Management"
                         description="Leading projects from conception to completion with agile methodologies."
                         delay={0.4}
-                    />
+                    /> */}
                 </div>
             </div>
         </section>
@@ -576,7 +576,7 @@ const ProjectsSection = () => {
       description: "A responsive React App using Poke API to explore Pokémon details with dynamic routing and API.",
       role: "Built a responsive React app with Poke API integration and reusable components.",
       technologies: ['React.js', 'React Router', 'Axios', 'Poke API', 'JavaScript', 'Tailwind CSS'],
-      date: "May-2025",
+     // date: "May-2025",
       imageUrl: "https://placehold.co/600x400/000000/FFFFFF?text=Pokemon+Explorer",
     },
     {
@@ -584,7 +584,7 @@ const ProjectsSection = () => {
       description: "A single page app to browse, add and manage products in a dynamic cart.",
       role: "Built the frontend with React, created a product form with validation, managed state via Context API.",
       technologies: ['React.js', 'JavaScript', 'Context API', 'Local Storage', 'React Router', 'React Toastify', 'nanoid'],
-      date: "March-2025",
+     // date: "March-2025",
       imageUrl: "https://placehold.co/600x400/000000/FFFFFF?text=E-Commerce+App",
     },
     {
@@ -592,7 +592,7 @@ const ProjectsSection = () => {
       description: "A creative, animated clone of the OBYS agency website showcasing smooth interactive animations and layered motion effects.",
       role: "Designed and implemented engaging UI animations using GSAP and Shery.js, while ensuring seamless responsiveness and consistency across all screen sizes.",
       technologies: ['HTML', 'CSS', 'JavaScript', 'GSAP', 'Shery.js'],
-      date: "June 2024",
+     // date: "June 2024",
       imageUrl: "https://placehold.co/600x400/000000/FFFFFF?text=OBYS+Clone",
     },
     
